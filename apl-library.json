@@ -1,20 +1,20 @@
 {
-  "name": "counterfix",
-  "package": "counterfix",
-  "version": "1.0.0",
-  "title": "مكتبة counterfix — مكتبة counterfix للغة APL للغة APL",
-  "description": "مكتبة counterfix للغة APL. كلمات عربية للغة APL تلف حزمة counterfix.",
-  "entry": "counterfix_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "counterfix"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "counterfix"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-counterfix"
+ "name": "counterfix",
+ "package": "counterfix",
+ "version": "1.0.0",
+ "title": "مكتبة counterfix للغة APL",
+ "description": "مكتبة counterfix للغة APL. كلمات عربية للغة APL تلف حزمة counterfix.",
+ "entry": "counterfix_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "counterfix"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "counterfix"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-counterfix"
 }
