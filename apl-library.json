@@ -3,7 +3,7 @@
  "package": "counterfix",
  "version": "1.0.0",
  "title": "مكتبة counterfix للغة APL",
- "description": "مكتبة counterfix للغة APL. كلمات عربية للغة APL تلف حزمة counterfix.",
+ "description": "تشخيص فشل نداءات النماذج اللغوية بأسماء عربية: الحكام وسؤالهم عن سبب الفشل.",
  "entry": "counterfix_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
